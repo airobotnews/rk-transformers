@@ -16,13 +16,14 @@ __version__ = "0.1.0"
 
 
 from .configuration import OptimizationConfig, QuantizationConfig, RKNNConfig
-from .load import patch_sentence_transformer
+from .load import patch_cross_encoder, patch_sentence_transformer
 from .modeling import RKRTModel, RKRTModelForFeatureExtraction, RKRTModelForMaskedLM, RKRTModelForSequenceClassification
 
 __all__ = [
     "RKNNConfig",
     "QuantizationConfig",
     "OptimizationConfig",
+    "patch_cross_encoder",
     "patch_sentence_transformer",
     "RKRTModel",
     "RKRTModelForFeatureExtraction",
